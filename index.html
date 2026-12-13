@@ -256,6 +256,41 @@ nav {
 #page-home .hero-tagline { font-size:calc(clamp(12px,3.5vw,15px) + 0.25rem); }
 #page-home .projects-events .eyebrow { font-size:calc(12px + 0.125rem); }
 #page-home .branch-pill { color:#321841; }
+
+/* Charcoal typography for the landing and contact pages. */
+#page-home, #page-contact {
+  --cream:#302C35;
+  --cream-dim:#302C35;
+  --section-muted:#302C35;
+}
+#page-home .hero-tagline,
+#page-home .projects-events .eyebrow,
+#page-home .projects-events > div:not(.eyebrow),
+#page-home .branch-pill,
+#page-contact .eyebrow,
+#page-contact .page-title,
+#page-contact .page-tagline,
+#page-contact .contact-label,
+#page-contact .form-field label,
+#page-contact .success-title,
+#page-contact .form-error a {
+  color:#302C35;
+}
+#page-home .hero-tagline,
+#page-home .projects-events .eyebrow,
+#page-home .projects-events > div:not(.eyebrow),
+#page-contact .eyebrow,
+#page-contact .page-title,
+#page-contact .success-title,
+#page-contact .contact-label,
+#page-contact .form-field label {
+  font-weight:700;
+}
+#page-contact .form-field input::placeholder,
+#page-contact .form-field textarea::placeholder,
+#page-contact .form-field select option {
+  color:#302C35;
+}
 </style>
 </head>
 <body>
@@ -443,7 +478,7 @@ nav {
     </div>
 
     <!-- PAGE 7: CONTACT -->
-    <div class="page theme-lavender" style="background:linear-gradient(160deg, #DECEE9 0%, #D0B9E0 100%);">
+    <div class="page theme-lavender" id="page-contact" style="background:linear-gradient(160deg, #DECEE9 0%, #D0B9E0 100%);">
       <div class="page-inner">
         <div class="eyebrow">Get In Touch</div>
         <h2 class="page-title">Contact and Inquiries</h2>
