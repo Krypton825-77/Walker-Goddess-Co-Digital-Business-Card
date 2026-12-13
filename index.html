@@ -291,6 +291,88 @@ nav {
 #page-contact .form-field select option {
   color:#302C35;
 }
+
+/* Individual branch palettes. */
+
+#page-barriers {
+ --gold:#C2457A; --gold-light:#C2457A; --gold-dim:#C2457A;
+ --cream:#F2D4E2; --cream-dim:#FFF8F0;
+ --section-accent:#C2457A; --section-muted:#FFF8F0;
+ --section-border:#C2457A55;
+ --branch-surface:rgba(255,255,255,.035);
+ --branch-hover:#C2457A15;
+ color:#FFF8F0;
+}
+
+#page-simply {
+ --gold:#5F7553; --gold-light:#5F7553; --gold-dim:#5F7553;
+ --cream:#2E221D; --cream-dim:#4A3A33;
+ --section-accent:#5F7553; --section-muted:#4A3A33;
+ --section-border:#5F755355;
+ --branch-surface:rgba(255,255,255,.55);
+ --branch-hover:#5F755315;
+ color:#4A3A33;
+}
+
+#page-denver {
+ --gold:#C9A84C; --gold-light:#C9A84C; --gold-dim:#C9A84C;
+ --cream:#FFF8F0; --cream-dim:#F5F0E6;
+ --section-accent:#C9A84C; --section-muted:#F5F0E6;
+ --section-border:#C9A84C55;
+ --branch-surface:rgba(255,255,255,.035);
+ --branch-hover:#C9A84C15;
+ color:#F5F0E6;
+}
+
+#page-studio {
+ --gold:#3FB8AF; --gold-light:#3FB8AF; --gold-dim:#3FB8AF;
+ --cream:#FFFFFF; --cream-dim:#D9DEE3;
+ --section-accent:#3FB8AF; --section-muted:#D9DEE3;
+ --section-border:#3FB8AF55;
+ --branch-surface:rgba(255,255,255,.035);
+ --branch-hover:#3FB8AF15;
+ color:#D9DEE3;
+}
+
+.page.branch-palette .page-title,
+.page.branch-palette .page-tagline,
+.page.branch-palette .eyebrow {
+ color:var(--section-accent);
+}
+.page.branch-palette .card-name,
+.page.branch-palette .catalog-entry-head h4 {
+ color:var(--cream);
+}
+.page.branch-palette .card-desc,
+.page.branch-palette .phoenix-poem {
+ color:var(--cream-dim);
+ opacity:1;
+}
+.page.branch-palette .card,
+.page.branch-palette .catalog-details,
+.page.branch-palette .teaser-block,
+.page.branch-palette .catalog-button,
+.page.branch-palette .application-pill {
+ background:var(--branch-surface);
+ border-color:var(--section-border);
+}
+.page.branch-palette .catalog-button:hover,
+.page.branch-palette .application-pill:hover {
+ background:var(--branch-hover);
+}
+.page.branch-palette .status-planned,
+.page.branch-palette .badge-dev,
+.page.branch-palette .badge-soon {
+ color:var(--section-accent);
+ background:var(--branch-hover);
+ border-color:var(--section-border);
+}
+#page-studio .status-live,
+#page-denver .status-published {
+ color:var(--section-accent);
+ background:var(--branch-hover);
+ border-color:var(--section-border);
+}
 </style>
 </head>
 <body>
@@ -376,7 +458,7 @@ nav {
     </div>
 
     <!-- PAGE 2: BREAKING BARRIERS -->
-    <div class="page theme-lavender" style="background:linear-gradient(160deg, #F4EDF9 0%, #E9DCF3 100%);">
+    <div class="page branch-palette theme-lavender" id="page-barriers" style="background:#1E1424;">
       <div class="page-inner">
         <div class="eyebrow">Branch 01</div>
         <h2 class="page-title">Breaking Barriers Co</h2>
@@ -398,7 +480,7 @@ nav {
     </div>
 
     <!-- PAGE 3: SIMPLY U -->
-    <div class="page theme-lavender" style="background:linear-gradient(160deg, #F4EDF9 0%, #E9DCF3 100%);">
+    <div class="page branch-palette theme-lavender" id="page-simply" style="background:#FBEFEA;">
       <div class="page-inner">
         <div class="eyebrow">Branch 02</div>
         <h2 class="page-title">Simply U</h2>
@@ -426,7 +508,7 @@ nav {
     </div>
 
     <!-- PAGE 5: DENVER LEGENDS -->
-    <div class="page theme-lavender updated-section" id="page-denver" style="background:linear-gradient(160deg, #F4EDF9 0%, #E9DCF3 100%);">
+    <div class="page branch-palette theme-lavender updated-section" id="page-denver" style="background:#1B2433;">
       <div class="page-inner">
         <div class="eyebrow">Branch 04</div>
         <h2 class="page-title">Denver Legends</h2>
@@ -443,7 +525,7 @@ nav {
     </div>
 
     <!-- PAGE 6: WGC STUDIO -->
-    <div class="page theme-lavender updated-section" id="page-studio" style="background:linear-gradient(160deg, #F4EDF9 0%, #E9DCF3 100%);">
+    <div class="page branch-palette theme-lavender updated-section" id="page-studio" style="background:#20262E;">
       <div class="page-inner">
         <div class="eyebrow">Branch 05</div>
         <h2 class="page-title">WGC Studios</h2>
